@@ -31,15 +31,15 @@ const STEPS = [
   },
   {
     t: "Receive your discount",
-    d: "Delivered straight to your inbox in time for Black Friday.",
+    d: "Delivered straight to your inbox in time for Christmas.",
     icon: "M8 21h8 M12 17v4 M7 4h10v5a5 5 0 01-10 0V4z M7 6H4v1a4 4 0 004 4 M17 6h3v1a4 4 0 01-4 4",
   },
 ]
 
 const CATEGORIES = [
   {
-    t: "Black Friday Charms & Bracelets",
-    d: "Sterling silver bracelets and charms to start or grow a collection at their lowest prices.",
+    t: "Christmas Charms & Bracelets",
+    d: "Sterling silver bracelets and charms to start or grow a collection this Christmas.",
     icon: "M12 21a8 8 0 100-16 8 8 0 000 16z M12 5V3 M9.5 9.5l5 5 M14.5 9.5l-5 5",
   },
   {
@@ -278,8 +278,8 @@ export default function PandoraRewardLander() {
               {"The Pandora Discounts They Don't Advertise"}
             </h1>
             <p className="mt-6 text-lg md:text-xl text-white/85 max-w-xl mx-auto leading-relaxed text-pretty">
-              Discover how shoppers are unlocking hidden discount codes on Black Friday bracelets, rings,
-              and Christmas gift sets this holiday season.
+              Discover how shoppers are unlocking hidden discount codes on charm bracelets, rings,
+              and gift sets this Christmas.
             </p>
             <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
               <CTAButton large>Apply Now</CTAButton>
@@ -347,7 +347,7 @@ export default function PandoraRewardLander() {
               Holiday savings
             </div>
             <h2 className="mt-3 font-black tracking-tight text-3xl md:text-5xl text-balance">
-              What You Can Do With Your Discount This Holiday Season
+              What You Can Do With Your Discount This Christmas
             </h2>
           </div>
 
@@ -475,10 +475,10 @@ export default function PandoraRewardLander() {
               Applications Open
             </span>
             <h2 className="mt-6 font-black tracking-tight text-4xl md:text-6xl leading-[1.05] text-balance">
-              Ready to Start Saving This Holiday Season?
+              Ready to Start Saving This Christmas?
             </h2>
             <p className="mt-4 text-white/85 text-lg max-w-xl mx-auto leading-relaxed text-pretty">
-              Join thousands of shoppers who have already claimed their discount code before Black Friday. Your holiday
+              Join thousands of shoppers who have already claimed their discount code before Christmas. Your holiday
               savings are just a few clicks away.
             </p>
           </div>

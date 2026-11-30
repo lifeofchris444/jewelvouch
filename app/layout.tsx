@@ -13,7 +13,7 @@ const SITE_URL = "https://www.pandoradiscounts.com"
 const SITE_NAME = "Pandora Discounts"
 const TITLE = "The Pandora Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on Black Friday bracelets, rings, and Christmas gift sets this holiday season. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden discount codes on charm bracelets, rings, and gift sets this Christmas. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
     "Pandora promo code",
     "Pandora discounts",
     "Pandora deals",
-    "Pandora Black Friday deals",
-    "Pandora Black Friday sale",
+    "Pandora Christmas deals",
+    "Pandora Christmas sale",
     "Pandora Christmas gifts",
     "Pandora holiday sale",
     "Pandora charm bracelet deals",
     "Pandora ring deals",
-    "Black Friday jewelry deals",
+    "Christmas jewelry deals",
     "holiday charms stocking stuffers",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
@@ -62,8 +62,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/og-image.jpg",
-        width: 1024,
-        height: 1024,
+        width: 1408,
+        height: 768,
         alt: "Sterling silver charm bracelets, rose gold rings and silver earrings beside an open blush pink jewelry box and black gift boxes tied with dusty rose ribbon, pine sprigs and warm string lights on a charcoal background",
       },
     ],
