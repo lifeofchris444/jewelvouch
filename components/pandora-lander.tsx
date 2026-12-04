@@ -38,7 +38,7 @@ const STEPS = [
 
 const CATEGORIES = [
   {
-    t: "Christmas Charms & Bracelets",
+    t: "Charms & Bracelets",
     d: "Sterling silver bracelets and charms to start or grow a collection this Christmas.",
     icon: "M12 21a8 8 0 100-16 8 8 0 000 16z M12 5V3 M9.5 9.5l5 5 M14.5 9.5l-5 5",
   },
@@ -48,13 +48,13 @@ const CATEGORIES = [
     icon: "M12 21a6 6 0 100-12 6 6 0 000 12z M9 6l3-3 3 3-3 3-3-3z",
   },
   {
-    t: "Christmas Gift Sets",
+    t: "Gift Sets",
     d: "Boxed bracelet and charm sets ready to wrap for everyone on your list.",
     icon: "M3 10h18v9a2 2 0 01-2 2H5a2 2 0 01-2-2v-9z M12 10v11 M3 14h18 M12 10c-2.5 0-4-1.2-4-2.8C8 5.5 10 5 12 7c2-2 4-1.5 4 .2 0 1.6-1.5 2.8-4 2.8z",
   },
   {
-    t: "Stocking Stuffers & Holiday Charms",
-    d: "Snowflake, ornament, and festive charms that fit perfectly under the tree.",
+    t: "Stocking Stuffers & Charms",
+    d: "Snowflake and ornament charms that fit perfectly under the tree.",
     icon: "M12 4l1.8 4.2L18 10l-4.2 1.8L12 16l-1.8-4.2L6 10l4.2-1.8z M18 16v4 M16 18h4",
   },
 ]
