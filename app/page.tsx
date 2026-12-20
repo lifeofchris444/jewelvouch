@@ -1,5 +1,9 @@
-import PandoraRewardLander from "@/components/pandora-lander"
+import PandoraLander from "@/components/target-lander"
 
-export default function Page() {
-  return <PandoraRewardLander />
+export default function Home() {
+  return (
+    <main>
+      <PandoraLander />
+    </main>
+  )
 }

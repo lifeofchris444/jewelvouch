@@ -10,10 +10,10 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.pandoradiscounts.com"
-const SITE_NAME = "Pandora Discounts"
-const TITLE = "The Pandora Discounts They Don't Advertise"
+const SITE_NAME = "Pandora $500 Gift Card"
+const TITLE = "Pandora Gift Card"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden discount codes on charm bracelets, rings, and gift sets this Christmas. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Follow the steps below to receive your $500 gift card. Complete each step to qualify. Verification is required before your $500 gift card is issued."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,18 +21,19 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
-    "Pandora discount code",
+    "Pandora $500 gift card",
+    "Pandora gift card",
     "Pandora promo code",
-    "Pandora discounts",
     "Pandora deals",
-    "Pandora Christmas deals",
-    "Pandora Christmas sale",
-    "Pandora Christmas gifts",
-    "Pandora holiday sale",
-    "Pandora charm bracelet deals",
-    "Pandora ring deals",
-    "jewelry deals for Christmas",
-    "Pandora charm stocking stuffers",
+    "Pandora $500 gift card program",
+    "Pandora holiday savings",
+    "bracelets",
+    "charms",
+    "rings",
+    "necklaces",
+    "jewelry",
+    "earrings",
+    "holiday shopping deals",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -61,10 +62,10 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/og-image.jpg",
-        width: 1408,
-        height: 768,
-        alt: "Sterling silver charm bracelets, rose gold rings and silver earrings beside an open blush pink jewelry box and black gift boxes tied with dusty rose ribbon, pine sprigs and warm string lights on a charcoal background",
+        url: "/images/pandora-gift-card.png",
+        width: 1168,
+        height: 880,
+        alt: "Pandora $500 gift card with a pink ribbon and bow",
       },
     ],
   },
@@ -72,15 +73,11 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/og-image.jpg"],
+    images: ["/images/pandora-gift-card.png"],
   },
   icons: {
-    icon: [
-      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
-      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
-      { url: "/icon.svg", type: "image/svg+xml" },
-    ],
-    apple: "/apple-icon.png",
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    apple: "/icon.svg",
   },
   other: {
     "apple-mobile-web-app-title": SITE_NAME,
@@ -88,10 +85,11 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  themeColor: "#17171B",
+  themeColor: "#FFFFFF",
   colorScheme: "light",
   width: "device-width",
   initialScale: 1,
+  userScalable: true,
 }
 
 export default function RootLayout({
@@ -100,8 +98,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-white">
-      <body className={`${inter.variable} font-sans antialiased`}>
+    <html lang="en" className={inter.variable} style={{ backgroundColor: "#FFFFFF", colorScheme: "light" }}>
+      <body className="font-sans antialiased" style={{ backgroundColor: "#FFFFFF", color: "#111213" }}>
         {children}
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
