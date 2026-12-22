@@ -10,31 +10,17 @@ const inter = Inter({
 })
 
 const SITE_URL = "https://www.pandoradiscounts.com"
-const SITE_NAME = "Pandora $500 Gift Card"
-const TITLE = "Pandora Gift Card"
+const SITE_NAME = "Pandora Discounts"
+const TITLE = "Pandora Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Follow the steps below to receive your $500 gift card. Complete each step to qualify. Verification is required before your $500 gift card is issued."
+  "Discover how shoppers are unlocking hidden discounts on bracelets, charms, rings, necklaces and more."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE,
   description: DESCRIPTION,
   applicationName: SITE_NAME,
-  keywords: [
-    "Pandora $500 gift card",
-    "Pandora gift card",
-    "Pandora promo code",
-    "Pandora deals",
-    "Pandora $500 gift card program",
-    "Pandora holiday savings",
-    "bracelets",
-    "charms",
-    "rings",
-    "necklaces",
-    "jewelry",
-    "earrings",
-    "holiday shopping deals",
-  ],
+  keywords: ["Pandora discounts", "Pandora deals", "Pandora discount program", "Pandora savings", "bracelets", "charms", "rings", "necklaces", "jewelry", "earrings", "shopping deals"],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
   publisher: SITE_NAME,
@@ -60,20 +46,11 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     siteName: SITE_NAME,
     locale: "en_US",
-    images: [
-      {
-        url: "/images/pandora-gift-card.png",
-        width: 1168,
-        height: 880,
-        alt: "Pandora $500 gift card with a pink ribbon and bow",
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/images/pandora-gift-card.png"],
   },
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
